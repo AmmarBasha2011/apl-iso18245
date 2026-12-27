@@ -1,0 +1,20 @@
+{
+  "name": "iso18245",
+  "package": "iso18245",
+  "version": "1.0.0",
+  "title": "مكتبة iso18245 للغة APL",
+  "description": "مكتبة iso18245 للغة APL. كلمات عربية للغة APL تلف حزمة iso18245.",
+  "entry": "iso18245_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "iso18245"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "iso18245"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-iso18245"
+}
